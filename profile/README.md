@@ -13,7 +13,17 @@
   <a href="mailto:hello@datainbox.ai">Contact</a>
 </p>
 
-## Current business context. Governed action.
+## Build with DataInbox
+
+[Try the template gallery](https://datainbox-ai.github.io/demos/templates/) or [run the JavaScript examples locally](https://github.com/DataInbox-AI/demos#run-the-examples) with Node.js. The examples use fictional inputs and need no account or API key.
+
+- **Build a branded chat.** Test [which questions need sign-in or a colleague](https://datainbox-ai.github.io/demos/templates/#webchat). Connect your own interface to a configured public channel with the [Web Chat SDK](https://datainbox.ai/developers#chat-sdk).
+- **Enrich a quote request.** [Match a branch](https://datainbox-ai.github.io/demos/templates/#contact) by domain and postcode. Try two matches and see when to ask for a branch ID.
+- **Reconcile a payment.** [Change a credit note’s approval](https://datainbox-ai.github.io/demos/templates/#webhook) and inspect the proposed outcome. Finance keeps control of the posting.
+
+Fork the [example rules and tests](https://github.com/DataInbox-AI/demos) to adapt them to your business. The experimental Inbox templates require separate setup. Check access and version in your environment before connecting your own API or MCP tool.
+
+## How DataInbox works
 
 DataInbox connects business events to current data, state, history, knowledge and rules. It gives people, systems and AI agents the context they need and governs which actions they may perform.
 
@@ -32,15 +42,15 @@ Your service code, business rules and test cases can remain company assets that 
 | --- | --- |
 | [How DataInbox works](https://datainbox.ai/what-is-datainbox) | The information layer and Active Inbox approach |
 | [For developers](https://datainbox.ai/developers) | A starting point for building with DataInbox |
-| [Public demo gallery](https://datainbox-ai.github.io/demos/) | Interactive synthetic scenario, public contract and experimental product template previews |
-| [Template library](https://datainbox.ai/inbox-examples/) | Business explanations of six DataInbox starting points |
+| [Public demo gallery](https://datainbox-ai.github.io/demos/) | Interactive code examples, sample inputs and experimental template previews |
+| [Template library](https://datainbox.ai/inbox-examples/) | Business tasks behind the templates |
 | [Technical documentation](https://docs.datainbox.ai/) | Technical guidance and reference material |
 | [Connectors & MCP](https://datainbox.ai/connectors) | Connecting your tools and systems |
 | [Agent governance](https://datainbox.ai/agent-governance) | Context, permissions and control for AI agents |
 
-## Try a public example
+## Contribute an example
 
-[From quote request to delivery promise](https://datainbox-ai.github.io/demos/quote-demo/) shows a company-owned decision rule and the handoff to planning or sales review. It runs with fictional values in the browser, without live AI or a production Inbox. The [template gallery](https://datainbox-ai.github.io/demos/templates/) shows six experimental product starting points alongside a downloadable design contract. The public [DataInbox template library](https://datainbox.ai/inbox-examples/) explains the business tasks behind them.
+Explore the [quote demo](https://datainbox-ai.github.io/demos/quote-demo/) and its [JSON Schema](https://github.com/DataInbox-AI/demos/blob/main/site/templates/quote-decision.schema.json). Share a fictional input, the expected result and the person who should review an exception.
 
 [Suggest a demo](https://github.com/DataInbox-AI/demos/issues/new?template=demo-request.yml) or [ask a public question](https://github.com/DataInbox-AI/demos/discussions) without sharing private data.
 
